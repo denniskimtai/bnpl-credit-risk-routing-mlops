@@ -1,0 +1,54 @@
+{
+  "alert_thresholds": {
+    "approval_rate_relative_change": 0.2,
+    "auto_approve_default_rate": 0.1,
+    "auto_deny_default_rate_minimum": 0.7,
+    "calibration_brier_score_increase": 0.05,
+    "feature_drift_psi": 0.1,
+    "score_distribution_psi": 0.1
+  },
+  "deployment_mode": "shadow_or_review_routing",
+  "feature_count": 26,
+  "minimum_logging_fields": [
+    "registry_id",
+    "model_name",
+    "application_id",
+    "prediction_timestamp",
+    "input_feature_snapshot",
+    "probability_default",
+    "decision_band",
+    "reviewer_decision",
+    "manual_override_reason",
+    "repayment_outcome",
+    "outcome_observed_at"
+  ],
+  "model_name": "random_forest_balanced_calibrated",
+  "monitored_metrics": [
+    "prediction_count",
+    "score_distribution",
+    "decision_band_distribution",
+    "approval_rate",
+    "human_review_rate",
+    "auto_deny_rate",
+    "feature_missing_rate",
+    "feature_drift_psi",
+    "score_drift_psi",
+    "manual_override_rate",
+    "eventual_default_rate_by_band",
+    "precision_recall_after_outcomes_mature",
+    "brier_score_after_outcomes_mature"
+  ],
+  "monitoring_status": "required_before_live_rollout",
+  "registry_id": "3953a0476ca4",
+  "requires_outcome_join": true,
+  "retraining_triggers": [
+    "score_distribution_psi >= 0.10",
+    "any_key_feature_psi >= 0.10",
+    "auto_approve_default_rate >= 0.10",
+    "auto_deny_default_rate < 0.70",
+    "approval_rate_relative_change >= 0.20",
+    "outcome_matured_precision_or_recall_below_policy"
+  ],
+  "shadow_mode_required": true,
+  "training_rows": 10345
+}

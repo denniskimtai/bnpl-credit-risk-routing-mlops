@@ -1,0 +1,33 @@
+{
+  "can_auto_decide": false,
+  "deployment_mode": "shadow_or_review_routing",
+  "model_name": "xgboost_weighted_calibrated",
+  "operating_policy": {
+    "auto_approve": {
+      "count": 350,
+      "coverage": 0.22551546391752578,
+      "default_rate": 0.06
+    },
+    "auto_approve_threshold": 0.3,
+    "auto_deny": {
+      "count": 405,
+      "coverage": 0.2609536082474227,
+      "default_rate": 0.6691358024691358
+    },
+    "auto_deny_threshold": 0.5,
+    "human_review": {
+      "count": 797,
+      "coverage": 0.5135309278350515,
+      "default_rate": 0.39397741530740277
+    }
+  },
+  "registry_id": "bd889efc8e17",
+  "registry_status": "candidate_routing_baseline",
+  "required_controls": [
+    "human_review_queue",
+    "shadow_mode_logging",
+    "manual_override_tracking",
+    "post_decision_outcome_collection"
+  ],
+  "selected_threshold": 0.5
+}

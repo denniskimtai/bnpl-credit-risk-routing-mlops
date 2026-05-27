@@ -1,0 +1,32 @@
+{
+  "approved_for_registry": false,
+  "feature_count": 26,
+  "model_name": "xgboost_weighted_calibrated",
+  "model_type": "CalibratedClassifierCV",
+  "operating_policy": {
+    "auto_approve": {
+      "count": 350,
+      "coverage": 0.22551546391752578,
+      "default_rate": 0.06
+    },
+    "auto_approve_threshold": 0.3,
+    "auto_deny": {
+      "count": 405,
+      "coverage": 0.2609536082474227,
+      "default_rate": 0.6691358024691358
+    },
+    "auto_deny_threshold": 0.5,
+    "human_review": {
+      "count": 797,
+      "coverage": 0.5135309278350515,
+      "default_rate": 0.39397741530740277
+    }
+  },
+  "registered_at_utc": "2026-05-07T20:05:28.948637+00:00",
+  "registry_id": "2960639e453d",
+  "registry_status": "candidate_routing_baseline",
+  "selected_threshold": 0.5,
+  "test_pr_auc": 0.657286423245879,
+  "test_precision": 0.6691358024691358,
+  "test_recall": 0.4471947194719472
+}

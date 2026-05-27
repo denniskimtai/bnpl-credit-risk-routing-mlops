@@ -1,0 +1,30 @@
+{
+  "feature_names": [
+    "num__age",
+    "num__monthly_income",
+    "num__credit_score",
+    "num__purchase_amount",
+    "num__bnpl_installments",
+    "num__debt_to_income_ratio",
+    "num__risk_score",
+    "num__app_usage_frequency",
+    "cat__employment_type_Salaried",
+    "cat__employment_type_Self-Employed",
+    "cat__employment_type_Student",
+    "cat__employment_type_Unemployed",
+    "cat__product_category_Beauty",
+    "cat__product_category_Electronics",
+    "cat__product_category_Fashion",
+    "cat__product_category_Home",
+    "cat__product_category_Sports",
+    "cat__customer_segment_High Risk",
+    "cat__customer_segment_Low Risk",
+    "cat__customer_segment_Medium Risk",
+    "cat__location_Australia",
+    "cat__location_Canada",
+    "cat__location_Germany",
+    "cat__location_India",
+    "cat__location_UK",
+    "cat__location_USA"
+  ]
+}

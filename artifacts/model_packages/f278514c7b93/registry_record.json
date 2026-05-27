@@ -1,0 +1,348 @@
+{
+  "approved_for_registry": false,
+  "fairness_report": {
+    "group_reports": {
+      "age_band": {
+        "actual_default_rate_span": {
+          "max_group": "18-24",
+          "max_value": 0.48828125,
+          "metric": "actual_default_rate",
+          "min_group": "45-54",
+          "min_value": 0.3368421052631579,
+          "span": 0.1514391447368421
+        },
+        "approval_rate_span": {
+          "max_group": "25-34",
+          "max_value": 0.8920454545454546,
+          "metric": "approval_rate",
+          "min_group": "55-64",
+          "min_value": 0.8421052631578947,
+          "span": 0.049940191387559896
+        },
+        "groups": [
+          {
+            "actual_default_rate": 0.48828125,
+            "approval_rate": 0.87109375,
+            "count": 256,
+            "coverage": 0.16494845360824742,
+            "group": "18-24",
+            "precision": 0.8181818181818182,
+            "predicted_default_rate": 0.12890625,
+            "recall": 0.216,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.3778409090909091,
+            "approval_rate": 0.8920454545454546,
+            "count": 352,
+            "coverage": 0.2268041237113402,
+            "group": "25-34",
+            "precision": 0.7368421052631579,
+            "predicted_default_rate": 0.10795454545454546,
+            "recall": 0.21052631578947367,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.36338028169014086,
+            "approval_rate": 0.8619718309859155,
+            "count": 355,
+            "coverage": 0.22873711340206185,
+            "group": "35-44",
+            "precision": 0.7959183673469388,
+            "predicted_default_rate": 0.13802816901408452,
+            "recall": 0.3023255813953488,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.3368421052631579,
+            "approval_rate": 0.881578947368421,
+            "count": 380,
+            "coverage": 0.24484536082474226,
+            "group": "45-54",
+            "precision": 0.7777777777777778,
+            "predicted_default_rate": 0.11842105263157894,
+            "recall": 0.2734375,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.3923444976076555,
+            "approval_rate": 0.8421052631578947,
+            "count": 209,
+            "coverage": 0.13466494845360824,
+            "group": "55-64",
+            "precision": 0.8181818181818182,
+            "predicted_default_rate": 0.15789473684210525,
+            "recall": 0.32926829268292684,
+            "threshold": 0.605
+          }
+        ],
+        "predicted_default_rate_span": {
+          "max_group": "55-64",
+          "max_value": 0.15789473684210525,
+          "metric": "predicted_default_rate",
+          "min_group": "25-34",
+          "min_value": 0.10795454545454546,
+          "span": 0.0499401913875598
+        }
+      },
+      "customer_segment": {
+        "actual_default_rate_span": {
+          "max_group": "High Risk",
+          "max_value": 0.49079754601226994,
+          "metric": "actual_default_rate",
+          "min_group": "Low Risk",
+          "min_value": 0.05434782608695652,
+          "span": 0.4364497199253134
+        },
+        "approval_rate_span": {
+          "max_group": "Low Risk",
+          "max_value": 1.0,
+          "metric": "approval_rate",
+          "min_group": "High Risk",
+          "min_value": 0.8264680105170903,
+          "span": 0.1735319894829097
+        },
+        "groups": [
+          {
+            "actual_default_rate": 0.49079754601226994,
+            "approval_rate": 0.8264680105170903,
+            "count": 1141,
+            "coverage": 0.7351804123711341,
+            "group": "High Risk",
+            "precision": 0.7878787878787878,
+            "predicted_default_rate": 0.17353198948290974,
+            "recall": 0.2785714285714286,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.05434782608695652,
+            "approval_rate": 1.0,
+            "count": 92,
+            "coverage": 0.059278350515463915,
+            "group": "Low Risk",
+            "precision": 0.0,
+            "predicted_default_rate": 0.0,
+            "recall": 0.0,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.10031347962382445,
+            "approval_rate": 1.0,
+            "count": 319,
+            "coverage": 0.20554123711340205,
+            "group": "Medium Risk",
+            "precision": 0.0,
+            "predicted_default_rate": 0.0,
+            "recall": 0.0,
+            "threshold": 0.605
+          }
+        ],
+        "predicted_default_rate_span": {
+          "max_group": "High Risk",
+          "max_value": 0.17353198948290974,
+          "metric": "predicted_default_rate",
+          "min_group": "Low Risk",
+          "min_value": 0.0,
+          "span": 0.17353198948290974
+        }
+      },
+      "employment_type": {
+        "actual_default_rate_span": {
+          "max_group": "Unemployed",
+          "max_value": 0.47527472527472525,
+          "metric": "actual_default_rate",
+          "min_group": "Self-Employed",
+          "min_value": 0.27877237851662406,
+          "span": 0.1965023467581012
+        },
+        "approval_rate_span": {
+          "max_group": "Self-Employed",
+          "max_value": 0.9028132992327366,
+          "metric": "approval_rate",
+          "min_group": "Unemployed",
+          "min_value": 0.8461538461538461,
+          "span": 0.05665945307889042
+        },
+        "groups": [
+          {
+            "actual_default_rate": 0.32019704433497537,
+            "approval_rate": 0.8842364532019704,
+            "count": 406,
+            "coverage": 0.2615979381443299,
+            "group": "Salaried",
+            "precision": 0.6595744680851063,
+            "predicted_default_rate": 0.11576354679802955,
+            "recall": 0.23846153846153847,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.27877237851662406,
+            "approval_rate": 0.9028132992327366,
+            "count": 391,
+            "coverage": 0.25193298969072164,
+            "group": "Self-Employed",
+            "precision": 0.7368421052631579,
+            "predicted_default_rate": 0.09718670076726342,
+            "recall": 0.25688073394495414,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.4731457800511509,
+            "approval_rate": 0.8542199488491049,
+            "count": 391,
+            "coverage": 0.25193298969072164,
+            "group": "Student",
+            "precision": 0.8421052631578947,
+            "predicted_default_rate": 0.14578005115089515,
+            "recall": 0.2594594594594595,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.47527472527472525,
+            "approval_rate": 0.8461538461538461,
+            "count": 364,
+            "coverage": 0.2345360824742268,
+            "group": "Unemployed",
+            "precision": 0.875,
+            "predicted_default_rate": 0.15384615384615385,
+            "recall": 0.2832369942196532,
+            "threshold": 0.605
+          }
+        ],
+        "predicted_default_rate_span": {
+          "max_group": "Unemployed",
+          "max_value": 0.15384615384615385,
+          "metric": "predicted_default_rate",
+          "min_group": "Self-Employed",
+          "min_value": 0.09718670076726342,
+          "span": 0.056659453078890434
+        }
+      },
+      "location": {
+        "actual_default_rate_span": {
+          "max_group": "UK",
+          "max_value": 0.4180327868852459,
+          "metric": "actual_default_rate",
+          "min_group": "India",
+          "min_value": 0.30434782608695654,
+          "span": 0.11368496079828938
+        },
+        "approval_rate_span": {
+          "max_group": "UK",
+          "max_value": 0.8934426229508197,
+          "metric": "approval_rate",
+          "min_group": "Germany",
+          "min_value": 0.8339483394833949,
+          "span": 0.0594942834674248
+        },
+        "groups": [
+          {
+            "actual_default_rate": 0.39591836734693875,
+            "approval_rate": 0.8816326530612245,
+            "count": 245,
+            "coverage": 0.15786082474226804,
+            "group": "Australia",
+            "precision": 0.8620689655172413,
+            "predicted_default_rate": 0.11836734693877551,
+            "recall": 0.25773195876288657,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.375886524822695,
+            "approval_rate": 0.8794326241134752,
+            "count": 282,
+            "coverage": 0.18170103092783504,
+            "group": "Canada",
+            "precision": 0.7941176470588235,
+            "predicted_default_rate": 0.12056737588652482,
+            "recall": 0.25471698113207547,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.4095940959409594,
+            "approval_rate": 0.8339483394833949,
+            "count": 271,
+            "coverage": 0.17461340206185566,
+            "group": "Germany",
+            "precision": 0.8,
+            "predicted_default_rate": 0.16605166051660517,
+            "recall": 0.32432432432432434,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.30434782608695654,
+            "approval_rate": 0.8774703557312253,
+            "count": 253,
+            "coverage": 0.16301546391752578,
+            "group": "India",
+            "precision": 0.6451612903225806,
+            "predicted_default_rate": 0.1225296442687747,
+            "recall": 0.2597402597402597,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.4180327868852459,
+            "approval_rate": 0.8934426229508197,
+            "count": 244,
+            "coverage": 0.15721649484536082,
+            "group": "UK",
+            "precision": 0.8461538461538461,
+            "predicted_default_rate": 0.10655737704918032,
+            "recall": 0.21568627450980393,
+            "threshold": 0.605
+          },
+          {
+            "actual_default_rate": 0.4046692607003891,
+            "approval_rate": 0.8715953307392996,
+            "count": 257,
+            "coverage": 0.16559278350515463,
+            "group": "USA",
+            "precision": 0.7878787878787878,
+            "predicted_default_rate": 0.12840466926070038,
+            "recall": 0.25,
+            "threshold": 0.605
+          }
+        ],
+        "predicted_default_rate_span": {
+          "max_group": "Germany",
+          "max_value": 0.16605166051660517,
+          "metric": "predicted_default_rate",
+          "min_group": "UK",
+          "min_value": 0.10655737704918032,
+          "span": 0.059494283467424844
+        }
+      }
+    },
+    "rows_evaluated": 1552,
+    "threshold": 0.605
+  },
+  "feature_count": 26,
+  "model_name": "random_forest_balanced_calibrated",
+  "model_type": "CalibratedClassifierCV",
+  "operating_policy": {
+    "auto_approve": {
+      "count": 404,
+      "coverage": 0.2603092783505155,
+      "default_rate": 0.07673267326732673
+    },
+    "auto_approve_threshold": 0.3,
+    "auto_deny": {
+      "count": 198,
+      "coverage": 0.12757731958762886,
+      "default_rate": 0.7878787878787878
+    },
+    "auto_deny_threshold": 0.605,
+    "human_review": {
+      "count": 950,
+      "coverage": 0.6121134020618557,
+      "default_rate": 0.43157894736842106
+    }
+  },
+  "registered_at_utc": "2026-05-27T06:37:20.339251+00:00",
+  "registry_id": "f278514c7b93",
+  "registry_status": "candidate_routing_baseline",
+  "selected_threshold": 0.605,
+  "test_pr_auc": 0.6472933402115254,
+  "test_precision": 0.7878787878787878,
+  "test_recall": 0.2613065326633166
+}

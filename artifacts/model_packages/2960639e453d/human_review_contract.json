@@ -1,0 +1,40 @@
+{
+  "deployment_mode": "shadow_or_review_routing",
+  "feedback_loop": {
+    "capture_override_reason": true,
+    "capture_reviewer_decision": true,
+    "join_repayment_outcome": true,
+    "use_for_retraining_after_outcome_matures": true
+  },
+  "human_review_coverage_estimate": 0.5135309278350515,
+  "human_review_default_rate_estimate": 0.39397741530740277,
+  "minimum_controls": [
+    "reviewer_audit_log",
+    "override_reason_required",
+    "policy_exception_tracking",
+    "sampled_quality_review_for_auto_approved_cases"
+  ],
+  "queue_routing_rules": {
+    "auto_approve": "log_and_optionally_sample_for_quality_review",
+    "auto_deny": "send_to_strict_review_or_deny_queue",
+    "human_review": "send_to_credit_reviewer_queue"
+  },
+  "registry_id": "2960639e453d",
+  "review_queue_status": "required",
+  "reviewer_actions": [
+    "approve",
+    "deny",
+    "request_more_information",
+    "override_model_band"
+  ],
+  "reviewer_payload_fields": [
+    "application_id",
+    "customer_profile",
+    "purchase_context",
+    "probability_default",
+    "decision_band",
+    "top_risk_factors",
+    "model_version",
+    "policy_thresholds"
+  ]
+}

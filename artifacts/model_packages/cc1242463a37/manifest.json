@@ -1,0 +1,18 @@
+{
+  "can_auto_decide": false,
+  "deployment_mode": "shadow_or_review_routing",
+  "files": {
+    "deployment_plan": "artifacts\\model_packages\\cc1242463a37\\deployment_plan.json",
+    "feature_names": "artifacts\\model_packages\\cc1242463a37\\feature_names.json",
+    "human_review_contract": "artifacts\\model_packages\\cc1242463a37\\human_review_contract.json",
+    "model": "artifacts\\model_packages\\cc1242463a37\\model.joblib",
+    "monitoring_contract": "artifacts\\model_packages\\cc1242463a37\\monitoring_contract.json",
+    "preprocessor": "artifacts\\model_packages\\cc1242463a37\\preprocessor.joblib",
+    "registry_record": "artifacts\\model_packages\\cc1242463a37\\registry_record.json"
+  },
+  "model_name": "xgboost_weighted",
+  "model_type": "XGBClassifier",
+  "package_dir": "artifacts\\model_packages\\cc1242463a37",
+  "registry_id": "cc1242463a37",
+  "registry_status": "candidate_routing_baseline"
+}
